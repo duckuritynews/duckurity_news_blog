@@ -2,7 +2,7 @@
 slug: guardduty-rds-data-activity
 title: "정상적으로 로그인한 해커를 찾아내는 방법"
 summary: "Amazon GuardDuty가 데이터베이스의 평소 사용 패턴을 학습해 데이터 유출과 파괴 징후를 찾는 원리와 한계를 쇼핑몰 주문 조회 사례로 살펴본다."
-publishedAt: "2026-12-24T09:00:00+09:00"
+publishedAt: "2026-12-29T09:00:00+09:00"
 draft: false
 authors: ["최상훈"]
 tags: ["AWS", "Amazon GuardDuty", "RDS", "PostgreSQL", "이상행위 탐지", "데이터 유출"]
